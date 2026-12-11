@@ -26,7 +26,7 @@ A classic Tic-Tac-Toe (XO) desktop game built with **C#** and **Windows Forms (.
 
 1. Clone the repository:
    ```
-   git clone https://github.com/zeyadabozaid18-prog/Tic-Tac-Toe-CSharp.git
+   git clone https://github.com/ziadsameh00/Tic-Tac-Toe-project.git
    ```
 2. Open `TicTacToe.sln` in Visual Studio 2022.
 3. Build and run the project (F5).
